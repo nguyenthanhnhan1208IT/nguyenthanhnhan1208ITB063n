@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi there, I'm Nguyễn Thành Nhân 👋</h1>
-<h3 align="center">Software Engineering Student Vietnam–Korea University of Information | Aspiring Full Stack & Cloud Developer</h3>
+<h3 align="center"> Information Teachnology Student Vietnam–Korea University of Information and Communication Technology (VKU) | 2026 – 2030 | Aspiring Full Stack & Cloud Developer</h3>
 
 <p align="center">
   <img src="https://komarev.com" alt="nguyenthanhnhan1208ITB063n" />
@@ -48,3 +48,6 @@
 ### 📫 Connect with Me
 - **GitHub:** [@nguyenthanhnhan1208ITB063n](https://github.com)
 - **Location:** Da Nang, Vietnam 🇻🇳
+- Phone : 0915128169
+- Gmail : ntnhan2112px@gmail.com
+                                TRY TO EVERYDAY TO HAVE A BETTTR FUTURE
