@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi there, I'm Nguyễn Thành Nhân 👋</h1>
-<h3 align="center">Software Engineering Student at VKU | Aspiring Full Stack & Cloud Developer</h3>
+<h3 align="center">Software Engineering Student Vietnam–Korea University of Information | Aspiring Full Stack & Cloud Developer</h3>
 
 <p align="center">
   <img src="https://komarev.com" alt="nguyenthanhnhan1208ITB063n" />
